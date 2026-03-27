@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Campanha: Páscoa de Portas Abertas Nova Multimarcas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e40af 100%); }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12 px-6 text-center shadow-lg">
+        <h1 class="text-4xl md:text-5xl font-bold mb-2">Páscoa de Portas Abertas Nova Multimarcas</h1>
+        <p class="text-xl opacity-90">Acelerando a sua liberdade em Cachoeiro de Itapemirim, ES</p>
+        <div class="mt-6 inline-block bg-white text-blue-900 px-6 py-2 rounded-full font-bold uppercase tracking-wider shadow-md">
+            Campanha: Sua Chave Nova no Ninho
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto py-10 px-4">
+        
+        <!-- Introdução e Metas -->
+        <section class="grid md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-700">
+                <h3 class="font-bold text-lg mb-2"><i class="fas fa-bullseye mr-2"></i>Objetivo</h3>
+                <p class="text-sm text-gray-600">Aumentar o volume de vendas em 25% no período da Páscoa e renovar a base de contactos para o segundo trimestre do ano.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-orange-500">
+                <h3 class="font-bold text-lg mb-2"><i class="fas fa-map-marker-alt mr-2"></i>Local</h3>
+                <p class="text-sm text-gray-600">Showroom Nova Multimarcas e pontos estratégicos em Cachoeiro (Shopping Sul e Praça Jerônimo Monteiro).</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-green-500">
+                <h3 class="font-bold text-lg mb-2"><i class="fas fa-gift mr-2"></i>Diferencial</h3>
+                <p class="text-sm text-gray-600">Vouchers de combustível, Tanque Cheio ou "Ovos de Ouro" (descontos progressivos) escondidos nos veículos do pátio.</p>
+            </div>
+        </section>
+
+        <!-- Navegação por Pilares -->
+        <div class="flex flex-wrap gap-2 mb-6 border-b border-gray-200">
+            <button onclick="showTab('marketing')" class="tab-btn px-6 py-3 font-semibold text-blue-700 border-b-2 border-blue-700 bg-white" id="defaultOpen">Marketing</button>
+            <button onclick="showTab('comercial')" class="tab-btn px-6 py-3 font-semibold text-gray-500 hover:text-blue-700">Comercial</button>
+            <button onclick="showTab('operacional')" class="tab-btn px-6 py-3 font-semibold text-gray-500 hover:text-blue-700">Operacional</button>
+            <button onclick="showTab('financeiro')" class="tab-btn px-6 py-3 font-semibold text-gray-500 hover:text-blue-700">Financeiro/Adm</button>
+        </div>
+
+        <!-- Conteúdo das Abas -->
+        <!-- MARKETING -->
+        <div id="marketing" class="tab-content active space-y-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm">
+                <h2 class="text-2xl font-bold text-blue-900 mb-6 flex items-center">
+                    <span class="bg-blue-100 p-2 rounded-lg mr-3"><i class="fas fa-megaphone"></i></span> 
+                    Pilar Marketing: Atração e Desejo
+                </h2>
+                <div class="space-y-6">
+                    <div class="border-l-2 border-blue-200 pl-4">
+                        <h4 class="font-bold text-blue-700 uppercase text-xs tracking-widest mb-2">Antes da Campanha</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li><strong>Teaser Social Media:</strong> Vídeos curtos com o "Coelhinho da Nova" escondendo chaves pela cidade.</li>
+                            <li><strong>Campanha Local:</strong> Spots de rádio focados no público de Cachoeiro de Itapemirim.</li>
+                            <li><strong>Landing Page:</strong> Página "Páscoa Premiada" para pré-registo e garantia de brinde exclusivo.</li>
+                        </ul>
+                    </div>
+                    <div class="border-l-2 border-orange-200 pl-4">
+                        <h4 class="font-bold text-orange-700 uppercase text-xs tracking-widest mb-2">Durante a Campanha</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li><strong>Live no Instagram:</strong> Mostra dos carros em oferta e dos "ovos premiados" no interior dos veículos.</li>
+                            <li><strong>WhatsApp Marketing:</strong> Envio de convites personalizados para a base de clientes atual.</li>
+                            <li><strong>Tráfego Pago:</strong> Anúncios geolocalizados num raio de 50km de Cachoeiro.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMERCIAL -->
+        <div id="comercial" class="tab-content space-y-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm">
+                <h2 class="text-2xl font-bold text-blue-900 mb-6 flex items-center">
+                    <span class="bg-blue-100 p-2 rounded-lg mr-3"><i class="fas fa-users"></i></span> 
+                    Pilar Comercial: Conversão e Encantamento
+                </h2>
+                <div class="space-y-6">
+                    <div class="border-l-2 border-blue-200 pl-4">
+                        <h4 class="font-bold text-blue-700 uppercase text-xs tracking-widest mb-2">Antes da Campanha</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li><strong>Treinamento:</strong> Alinhamento da equipa sobre as condições de financiamento e abordagem temática.</li>
+                            <li><strong>Reativação:</strong> Vendedores devem contactar leads dos últimos 90 dias que não fecharam negócio.</li>
+                        </ul>
+                    </div>
+                    <div class="border-l-2 border-orange-200 pl-4">
+                        <h4 class="font-bold text-orange-700 uppercase text-xs tracking-widest mb-2">Durante a Campanha</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li><strong>Test Drive Premiado:</strong> Todo o cliente que realizar um test drive ganha um chocolate gourmet de marca local.</li>
+                            <li><strong>Roleta da Sorte:</strong> No momento da compra, o cliente gira uma roleta para prémios extra (IPVA pago, bónus na retoma).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- OPERACIONAL -->
+        <div id="operacional" class="tab-content space-y-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm">
+                <h2 class="text-2xl font-bold text-blue-900 mb-6 flex items-center">
+                    <span class="bg-blue-100 p-2 rounded-lg mr-3"><i class="fas fa-cogs"></i></span> 
+                    Pilar Operacional: Entrega e Experiência
+                </h2>
+                <div class="space-y-6">
+                    <div class="border-l-2 border-blue-200 pl-4">
+                        <h4 class="font-bold text-blue-700 uppercase text-xs tracking-widest mb-2">Antes da Campanha</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li><strong>Estética Automóvel:</strong> Garantir que 100% do stock da Nova Multimarcas esteja higienizado e polido.</li>
+                            <li><strong>Decoração:</strong> Visual da loja com elementos temáticos elegantes para receber as famílias.</li>
+                        </ul>
+                    </div>
+                    <div class="border-l-2 border-orange-200 pl-4">
+                        <h4 class="font-bold text-orange-700 uppercase text-xs tracking-widest mb-2">Durante a Campanha</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li><strong>Logística de Test Drive:</strong> Rotas rápidas pré-definidas para evitar esperas prolongadas.</li>
+                            <li><strong>Espaço Família:</strong> Área dedicada para entretenimento de crianças enquanto os pais negociam.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FINANCEIRO -->
+        <div id="financeiro" class="tab-content space-y-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm">
+                <h2 class="text-2xl font-bold text-blue-900 mb-6 flex items-center">
+                    <span class="bg-blue-100 p-2 rounded-lg mr-3"><i class="fas fa-hand-holding-usd"></i></span> 
+                    Pilar Financeiro/Adm: Viabilidade e Gestão
+                </h2>
+                <div class="space-y-6">
+                    <div class="border-l-2 border-blue-200 pl-4">
+                        <h4 class="font-bold text-blue-700 uppercase text-xs tracking-widest mb-2">Antes da Campanha</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li><strong>Parcerias Bancárias:</strong> Negociar taxas especiais com bancos parceiros exclusivas para o evento.</li>
+                            <li><strong>Orçamento:</strong> Aprovação da verba para brindes, marketing e comissões extra.</li>
+                        </ul>
+                    </div>
+                    <div class="border-l-2 border-orange-200 pl-4">
+                        <h4 class="font-bold text-orange-700 uppercase text-xs tracking-widest mb-2">Durante a Campanha</h4>
+                        <ul class="list-disc list-inside text-gray-600 space-y-2">
+                            <li><strong>Plantão de Crédito:</strong> Aprovação rápida de propostas para fecho imediato no showroom.</li>
+                            <li><strong>Controlo de Brindes:</strong> Gestão de stock de ovos e vouchers para garantir a entrega a todos os premiados.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Estratégia de Pós-Campanha (Recuperação de Leads) -->
+        <section class="mt-12 bg-slate-900 text-white p-10 rounded-3xl">
+            <h2 class="text-3xl font-bold mb-6 text-center">O Plano "Ovo de Ouro": Pós-Campanha</h2>
+            <p class="mb-8 text-center text-blue-200 text-lg">Estratégia para leads que visitaram a Nova Multimarcas mas não fecharam durante o evento.</p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+                    <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fas fa-filter mr-2 text-yellow-400"></i> Classificação</h3>
+                    <p class="text-sm text-blue-100">Segmentar leads: <br>1. Aguardando Crédito<br>2. Dúvida sobre o Modelo<br>3. Avaliação do Usado abaixo do esperado.</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+                    <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fas fa-reply-all mr-2 text-yellow-400"></i> Ação "Prorrogação"</h3>
+                    <p class="text-sm text-blue-100">Contacto telefónico na semana seguinte: "Conseguimos manter as condições de Páscoa por mais 48h apenas para si".</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+                    <h3 class="text-xl font-bold mb-4 flex items-center"><i class="fas fa-chart-line mr-2 text-yellow-400"></i> CRM & Remarketing</h3>
+                    <p class="text-sm text-blue-100">Inserir objeções no CRM e rodar anúncios focados nos modelos que o cliente demonstrou interesse.</p>
+                </div>
+            </div>
+
+            <div class="mt-10 p-6 bg-yellow-500 rounded-2xl text-blue-900 font-bold text-center shadow-lg">
+                <i class="fas fa-clock mr-2"></i> Lembrete Crítico: Contactar os leads "quentes" em no máximo 72h após o fim da campanha para evitar o arrefecimento do interesse.
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-200 py-8 text-center mt-12 border-t border-gray-300">
+        <p class="text-gray-700 font-bold">Nova Multimarcas - Cachoeiro de Itapemirim, ES</p>
+        <p class="text-xs text-gray-500 mt-2 tracking-widest">PLANEAMENTO ESTRATÉGICO DE VENDAS 2024</p>
+    </footer>
+
+    <script>
+        function showTab(tabName) {
+            // Esconde todas as abas
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+            
+            // Remove estilo ativo de todos os botões
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('text-blue-700', 'border-b-2', 'border-blue-700', 'bg-white');
+                btn.classList.add('text-gray-500');
+            });
+
+            // Mostra a aba clicada
+            document.getElementById(tabName).classList.add('active');
+            
+            // Adiciona estilo ativo ao botão clicado
+            const activeBtn = event.currentTarget;
+            activeBtn.classList.remove('text-gray-500');
+            activeBtn.classList.add('text-blue-700', 'border-b-2', 'border-blue-700', 'bg-white');
+        }
+    </script>
+</body>
+</html>
